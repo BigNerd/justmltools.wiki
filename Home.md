@@ -1,5 +1,5 @@
 # Standardized Directory Layout
-justmltools suggests the following directory layout for reading and writing your machine learning data:
+justmltools suggests and supports the following directory layout for reading and writing your machine learning data:
 ```
 <your_top_level_data_folder>
 │
