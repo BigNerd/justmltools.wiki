@@ -25,8 +25,14 @@ justmltools suggests and supports the following directory layout for organizing 
         │   <your_output_file_2>
         |   ...
 ```
-In a local file system the prefix can be any root path, such as /opt/ml/ or C:\projects\my_project\data, for example.
-In an S3 bucket the prefix can be any root path, such as /projects/my_project, for example.
+In a local file system the prefix can be any root path, such as `/opt/ml/` or `C:\projects\my_project\data`, for example.
+In an S3 bucket the prefix can be any root path, such as `/projects/my_project`, for example.
 In an MLflow experiment run, artifacts can be stored in the same layout, but require no prefix.
 
-Beneath the suggested standard paths such as input/config, input/data, model, and output, you can either store files directly or use further sub paths to organize your files.
+Beneath the suggested standard paths
+* `input/config`
+* `input/data/`
+* `model/`
+* `output/` 
+
+you can either store files directly or use further sub paths to organize your files.
