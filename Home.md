@@ -1,5 +1,5 @@
-# Standardized Directory Layout
-justmltools suggests and supports the following directory layout for organizing your machine learning data in any local file system, in AWS S3 buckets and/or in MLflow experiment runs:
+# Standardized Path Layout
+justmltools suggests and supports the following path layout for organizing your machine learning data in any local file system, in AWS S3 buckets and/or in MLflow experiment runs:
 ```
 <prefix>
 │
