@@ -36,3 +36,7 @@ Beneath the suggested standard paths
 * `output/` 
 
 you can either store files directly or use further sub paths to organize your files.
+
+# Typical Sequence of a Machine Learning Process
+
+![alt text](https://github.com/BigNerd/justmltools/blob/master/doc/plantuml/typical_sequence_diagram.png)
